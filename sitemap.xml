@@ -32,4 +32,11 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- 4. Vertical para o Mercado Imobiliário -->
+  <url>
+    <loc>https://lumionis-ai.com/real-estate/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>

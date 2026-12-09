@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Primary Meta Tags -->
+  <title>LUMIONIS Real Estate • IA, Automação e Inovação para o Mercado Imobiliário</title>
+  <meta name="title" content="LUMIONIS Real Estate • IA, Automação e Inovação para o Mercado Imobiliário">
+  <meta name="description" content="A LUMIONIS Real Estate desenvolve agentes de inteligência artificial, automações com n8n, integrações e experiências digitais para imobiliárias, corretores, incorporadoras e construtoras.">
+  <meta name="keywords" content="inteligência artificial imobiliária, automação para imobiliárias, qualificação de leads imobiliários, atendimento WhatsApp imobiliária, n8n, landing page empreendimento, tecnologia mercado imobiliário">
+  <meta name="author" content="LUMIONIS">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#05050a">
+  <link rel="canonical" href="https://lumionis-ai.com/real-estate/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lumionis-ai.com/real-estate/">
+  <meta property="og:title" content="LUMIONIS Real Estate • Inovação tecnológica para o mercado imobiliário">
+  <meta property="og:description" content="Agentes de IA, automação de processos comerciais, integração de sistemas e presença digital para empresas e profissionais do setor imobiliário.">
+  <meta property="og:image" content="https://lumionis-ai.com/real-estate/assets/images/logo.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="LUMIONIS Real Estate • Inovação tecnológica para o mercado imobiliário">
+  <meta property="twitter:description" content="Inteligência artificial, automação e soluções digitais para imobiliárias, corretores, incorporadoras e construtoras.">
+  <meta property="twitter:image" content="https://lumionis-ai.com/real-estate/assets/images/logo.jpg">
+
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/images/logo.jpg">
+
+  <!-- Google Fonts: Inter & JetBrains Mono (mesmas do site original) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS Runtime (mesma configuração de marca do site original) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#05050a',
+            brandSurface: '#090c14',
+            brandElevated: '#0f1422',
+            brandCyan: '#00F5FF',
+            brandBlue: '#3B82F6',
+            brandPurple: '#8B5CF6'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons Runtime -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Design system LUMIONIS (cópia do original) + extensão da vertical -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/realestate.css">
+</head>
+<body class="bg-brandDark text-zinc-400 font-sans antialiased relative selection:bg-brandPurple/30 selection:text-white bg-tech-grid">
+
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Auras atmosféricas (padrão do site original) -->
+  <div class="aura-wrapper fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <div class="aura-glow aura-purple w-[600px] h-[600px] top-[-100px] left-1/2 -translate-x-1/2 opacity-60"></div>
+    <div class="aura-glow aura-blue w-[500px] h-[500px] top-[1400px] right-[-100px] opacity-40"></div>
+    <div class="aura-glow aura-cyan w-[550px] h-[550px] top-[2600px] left-[-150px] opacity-35"></div>
+    <div class="aura-glow aura-purple w-[600px] h-[600px] bottom-[400px] right-1/4 opacity-40"></div>
+  </div>
+
+  <!-- =========================================================================
+       1. HEADER / NAVEGAÇÃO
+       ========================================================================= -->
+  <header id="main-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-6 lg:px-12 border-b border-transparent">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center gap-3 group min-w-0">
+        <div class="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden border border-white/10 shadow-lg shadow-black/50 group-hover:border-brandCyan/50 transition-colors shrink-0">
+          <img src="assets/images/logo.jpg" alt="Logo LUMIONIS" class="w-full h-full object-cover">
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="text-white font-bold tracking-tight text-base sm:text-lg leading-tight group-hover:text-brandCyan transition-colors whitespace-nowrap">
+            LUMIONIS
+          </span>
+          <span class="font-mono text-[8px] sm:text-[9px] uppercase tracking-widest text-zinc-400 truncate">AI &amp; DIGITAL INNOVATION</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-xs font-medium tracking-wide" aria-label="Navegação principal">
+        <a href="#hero" class="nav-link text-zinc-300 hover:text-white transition-colors">Início</a>
+        <a href="#mercado" class="nav-link text-zinc-400 hover:text-white transition-colors">O Mercado</a>
+        <a href="#solucoes" class="nav-link text-zinc-400 hover:text-white transition-colors">Soluções</a>
+        <a href="#ia" class="nav-link text-zinc-400 hover:text-white transition-colors">IA na Prática</a>
+        <a href="#diferenciais" class="nav-link text-zinc-400 hover:text-white transition-colors">Diferenciais</a>
+        <a href="#contato" class="nav-link text-zinc-400 hover:text-white transition-colors">Contato</a>
+      </nav>
+
+      <!-- Header CTA (oculto apenas entre 1024 e 1279px, onde o menu ocupa o espaço) -->
+      <div class="hidden sm:flex lg:hidden xl:flex items-center gap-4">
+        <a href="../pt-br/" class="site-switch hidden xl:inline-flex" title="Site institucional da LUMIONIS">
+          <i data-lucide="arrow-up-left" class="w-3 h-3"></i>
+          <span>lumionis-ai.com</span>
+        </a>
+        <a href="https://wa.me/5521998563527?text=Ol%C3%A1,%20Gabriel!%20Conheci%20a%20LUMIONIS%20Real%20Estate%20e%20gostaria%20de%20conversar%20sobre%20solu%C3%A7%C3%B5es%20para%20o%20mercado%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn-lumionis-primary text-xs py-2 px-5">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 mr-2"></i>
+          <span>Falar com a LUMIONIS</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button id="mobile-toggle" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden p-2 rounded-xl bg-white/5 border border-white/10 text-zinc-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brandCyan/60">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-3 max-w-7xl mx-auto rounded-2xl p-6 bg-brandSurface/95 border border-white/10 shadow-2xl backdrop-blur-2xl">
+      <nav class="flex flex-col gap-4 text-sm font-medium" aria-label="Navegação mobile">
+        <a href="#hero" class="mobile-link text-zinc-300 hover:text-white py-1">Início</a>
+        <a href="#mercado" class="mobile-link text-zinc-400 hover:text-white py-1">O Mercado</a>
+        <a href="#solucoes" class="mobile-link text-zinc-400 hover:text-white py-1">Soluções</a>
+        <a href="#ia" class="mobile-link text-zinc-400 hover:text-white py-1">IA na Prática</a>
+        <a href="#diferenciais" class="mobile-link text-zinc-400 hover:text-white py-1">Diferenciais</a>
+        <a href="#contato" class="mobile-link text-zinc-400 hover:text-white py-1">Contato</a>
+      </nav>
+
+      <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-3">
+        <a href="../pt-br/" class="text-xs text-zinc-400 font-mono hover:text-white flex items-center gap-2">
+          <i data-lucide="arrow-up-left" class="w-3.5 h-3.5"></i> Site institucional LUMIONIS
+        </a>
+        <a href="https://wa.me/5521998563527?text=Ol%C3%A1,%20Gabriel!%20Conheci%20a%20LUMIONIS%20Real%20Estate%20e%20gostaria%20de%20conversar%20sobre%20solu%C3%A7%C3%B5es%20para%20o%20mercado%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn-lumionis-primary w-full text-center mt-2 text-xs py-2.5">
+          <i data-lucide="message-circle" class="w-4 h-4 mr-2"></i>
+          Falar com a LUMIONIS
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+  <!-- =========================================================================
+       2. HERO
+       ========================================================================= -->
+  <section id="hero" class="relative min-h-screen flex items-center pt-32 pb-36 lg:pb-48 px-4 sm:px-6 lg:px-12 overflow-hidden">
+    <!-- Particle Canvas (reaproveitado do original) -->
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-70" aria-hidden="true"></canvas>
+
+    <!-- Skyline luminoso (novo componente) -->
+    <svg class="hero-skyline" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="skyStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+          <stop offset="25%" stop-color="#00F5FF" stop-opacity="0.55"/>
+          <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+          <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="skyFill" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+          <stop offset="100%" stop-color="#05050a" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path class="sky-fill" d="M0 200 V140 H70 V105 H120 V130 H200 V70 H260 V35 H300 V90 H370 V120 H460 V55 H515 V100 H590 V25 H635 V80 H720 V110 H780 V50 H850 V95 H900 V130 H990 V65 H1045 V105 H1110 V85 H1200 V200 Z" fill="url(#skyFill)"/>
+      <path class="sky-line" d="M0 200 V140 H70 V105 H120 V130 H200 V70 H260 V35 H300 V90 H370 V120 H460 V55 H515 V100 H590 V25 H635 V80 H720 V110 H780 V50 H850 V95 H900 V130 H990 V65 H1045 V105 H1110 V85 H1200 V200" fill="none" stroke="url(#skyStroke)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+      <g class="sky-windows">
+        <rect x="214" y="90" width="8" height="6" style="--d:0s"/>
+        <rect x="236" y="112" width="8" height="6" style="--d:1.4s"/>
+        <rect x="272" y="55" width="8" height="6" style="--d:2.2s"/>
+        <rect x="282" y="82" width="8" height="6" style="--d:0.6s"/>
+        <rect x="474" y="72" width="8" height="6" style="--d:3.1s"/>
+        <rect x="494" y="98" width="8" height="6" style="--d:1.9s"/>
+        <rect x="602" y="44" width="8" height="6" style="--d:0.9s"/>
+        <rect x="616" y="70" width="8" height="6" style="--d:2.7s"/>
+        <rect x="604" y="96" width="8" height="6" style="--d:3.8s"/>
+        <rect x="794" y="68" width="8" height="6" style="--d:1.1s"/>
+        <rect x="826" y="92" width="8" height="6" style="--d:2.5s"/>
+        <rect x="1004" y="84" width="8" height="6" style="--d:0.3s"/>
+        <rect x="1024" y="110" width="8" height="6" style="--d:3.4s"/>
+        <rect x="1126" y="104" width="8" height="6" style="--d:1.6s"/>
+      </g>
+    </svg>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+      <!-- Copy -->
+      <div class="lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
+        <div class="badge-tech mb-6">
+          <span class="badge-dot"></span>
+          <span>LUMIONIS Real Estate</span>
+        </div>
+
+        <h1 class="hero-title hero-title--split font-extrabold text-white tracking-tight max-w-3xl text-balance mb-6">
+          Inovação que faz o mercado imobiliário <span class="text-gradient-lumionis">atender, qualificar e vender melhor.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed mb-10">
+          Somos a parceira de inovação tecnológica de imobiliárias, corretores, incorporadoras e construtoras. Conectamos inteligência artificial, agentes, automações, integrações e experiências digitais ao seu processo comercial — do primeiro contato do cliente até a visita.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-10">
+          <a href="https://wa.me/5521998563527?text=Ol%C3%A1,%20Gabriel!%20Conheci%20a%20LUMIONIS%20Real%20Estate%20e%20gostaria%20de%20conversar%20sobre%20solu%C3%A7%C3%B5es%20para%20o%20mercado%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn-lumionis-primary w-full sm:w-auto text-sm py-3.5 px-8 group">
+            <i data-lucide="message-square" class="w-4 h-4 mr-2.5 group-hover:scale-110 transition-transform"></i>
+            <span>Agendar uma conversa</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+          <a href="#solucoes" class="btn-lumionis-secondary w-full sm:w-auto text-sm py-3.5 px-8">
+            <i data-lucide="layers" class="w-4 h-4 mr-2 text-brandCyan"></i>
+            <span>Explorar soluções</span>
+          </a>
+        </div>
+
+        <!-- Público atendido -->
+        <div class="w-full max-w-2xl pt-6 border-t border-white/5">
+          <div class="text-[10px] font-mono uppercase tracking-widest text-zinc-500 mb-3">Soluções para</div>
+          <ul class="audience-list" aria-label="Público atendido">
+            <li><i data-lucide="building-2"></i>Imobiliárias</li>
+            <li><i data-lucide="user-round-check"></i>Corretores</li>
+            <li><i data-lucide="hard-hat"></i>Incorporadoras</li>
+            <li><i data-lucide="construction"></i>Construtoras</li>
+            <li><i data-lucide="key-round"></i>Administradoras</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Visual: simulação de agente (novo componente) -->
+      <div class="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none">
+        <div class="agent-demo glass-panel rounded-3xl border border-white/10 card-tech-glow" id="agent-demo">
+          <div class="agent-demo__head">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="agent-avatar"><i data-lucide="bot" class="w-4 h-4"></i></div>
+              <div class="min-w-0">
+                <div class="text-sm font-semibold text-white truncate">Assistente virtual da imobiliária</div>
+                <div class="text-[10px] font-mono text-emerald-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block"></span>online • WhatsApp</div>
+              </div>
+            </div>
+            <span class="font-mono text-[10px] text-zinc-500 shrink-0">AGENTE IA</span>
+          </div>
+
+          <div class="agent-demo__body" aria-live="off">
+            <div class="msg msg--in" data-step="0">Olá! Vi o anúncio do apartamento de 2 quartos. Ainda está disponível?</div>
+            <div class="msg msg--out" data-step="1">Olá! Está sim. Para eu te indicar as melhores opções: você procura para morar ou para investir?</div>
+            <div class="msg msg--in" data-step="2">Para morar. Até R$ 600 mil, de preferência perto do metrô.</div>
+            <div class="msg msg--out" data-step="3">Perfeito! Separei imóveis nesse perfil. Posso agendar uma visita com um corretor especialista na região?</div>
+            <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+
+            <div class="lead-card" data-step="4">
+              <div class="flex items-center justify-between mb-2">
+                <span class="font-mono text-[10px] uppercase tracking-widest text-brandCyan">Lead qualificado</span>
+                <span class="lead-badge">Prioridade alta</span>
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-[11px]">
+                <div><span class="lead-k">Objetivo</span><span class="lead-v">Moradia</span></div>
+                <div><span class="lead-k">Faixa</span><span class="lead-v">Até 600 mil</span></div>
+                <div><span class="lead-k">Região</span><span class="lead-v">Perto do metrô</span></div>
+              </div>
+              <div class="mt-3 pt-2 border-t border-white/5 text-[11px] text-zinc-400 flex items-center gap-1.5">
+                <i data-lucide="git-branch" class="w-3.5 h-3.5 text-brandPurple"></i>
+                Encaminhado ao corretor da região e registrado no CRM
+              </div>
+            </div>
+          </div>
+
+          <div class="agent-demo__foot">
+            <i data-lucide="info" class="w-3 h-3"></i>
+            Simulação ilustrativa do funcionamento de um agente de atendimento.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. O MERCADO IMOBILIÁRIO
+       ========================================================================= -->
+  <section id="mercado" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="max-w-3xl mb-14 reveal-on-scroll">
+        <div class="badge-tech mb-4">
+          <span class="badge-dot"></span>
+          <span>O Mercado Imobiliário</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+          Um setor movido a relacionamento, <span class="text-gradient-lumionis">que ainda perde oportunidades no processo.</span>
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+          Cada contato pode representar uma negociação de alto valor. Mesmo assim, boa parte da operação comercial ainda depende de tarefas manuais, respostas tardias e informações espalhadas em canais diferentes.
+        </p>
+      </div>
+
+      <!-- Desafios -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-16">
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-rose-400 bg-rose-500/10 border-rose-500/20"><i data-lucide="clock-alert"></i></div>
+          <h3>Leads que esfriam sem resposta</h3>
+          <p>Contatos chegam à noite, nos fins de semana ou em horários de pico — e o interesse diminui enquanto aguardam o retorno.</p>
+        </article>
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-amber-400 bg-amber-500/10 border-amber-500/20"><i data-lucide="repeat-2"></i></div>
+          <h3>Atendimento repetitivo e manual</h3>
+          <p>Corretores gastam tempo respondendo as mesmas perguntas sobre valores, disponibilidade e documentação, em vez de negociar.</p>
+        </article>
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-brandCyan bg-brandCyan/10 border-brandCyan/20"><i data-lucide="split"></i></div>
+          <h3>Leads dispersos em vários canais</h3>
+          <p>Site, anúncios, portais, redes sociais e WhatsApp geram contatos que nem sempre chegam organizados a um único lugar.</p>
+        </article>
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-brandPurple bg-brandPurple/10 border-brandPurple/20"><i data-lucide="users"></i></div>
+          <h3>Distribuição sem critério</h3>
+          <p>Sem regras claras de rodízio, região ou especialidade, oportunidades se concentram em poucos corretores ou ficam sem dono.</p>
+        </article>
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-brandBlue bg-brandBlue/10 border-brandBlue/20"><i data-lucide="eye-off"></i></div>
+          <h3>Pouca visibilidade do funil</h3>
+          <p>Fica difícil saber em que etapa está cada cliente, quais contatos precisam de follow-up e de onde vêm as melhores oportunidades.</p>
+        </article>
+        <article class="challenge-card reveal-on-scroll">
+          <div class="challenge-icon text-emerald-400 bg-emerald-500/10 border-emerald-500/20"><i data-lucide="monitor-x"></i></div>
+          <h3>Presença digital que não converte</h3>
+          <p>Sites e páginas de empreendimentos que apresentam imóveis, mas não capturam, qualificam nem encaminham o interesse do visitante.</p>
+        </article>
+      </div>
+
+      <!-- Transformação: antes x depois (novo componente) -->
+      <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-white/10 reveal-on-scroll">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-brandCyan mb-2">A oportunidade de transformação</div>
+            <h3 class="text-xl sm:text-2xl font-bold text-white">O que muda quando a tecnologia assume o operacional</h3>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Comparar cenários">
+            <button type="button" role="tab" id="tab-antes" aria-controls="panel-compare" aria-selected="false" data-mode="antes">Operação tradicional</button>
+            <button type="button" role="tab" id="tab-depois" aria-controls="panel-compare" aria-selected="true" data-mode="depois" class="active">Com a LUMIONIS</button>
+          </div>
+        </div>
+
+        <div id="panel-compare" class="compare-grid" data-mode="depois" role="tabpanel">
+          <div class="compare-row">
+            <div class="compare-label"><i data-lucide="message-circle"></i>Primeiro contato</div>
+            <p class="compare-text" data-antes="Depende de alguém disponível para responder; fora do horário, o cliente espera." data-depois="Agente de IA responde no WhatsApp a qualquer hora, com informações configuradas pela empresa."></p>
+          </div>
+          <div class="compare-row">
+            <div class="compare-label"><i data-lucide="filter"></i>Qualificação</div>
+            <p class="compare-text" data-antes="Perguntas repetidas em cada conversa e dados anotados de forma dispersa." data-depois="Perfil, objetivo, faixa de investimento e região coletados de forma estruturada."></p>
+          </div>
+          <div class="compare-row">
+            <div class="compare-label"><i data-lucide="git-branch"></i>Distribuição</div>
+            <p class="compare-text" data-antes="Encaminhamento manual, sem critério definido e sem histórico." data-depois="Regras automáticas por região, especialidade ou rodízio, com o contexto da conversa."></p>
+          </div>
+          <div class="compare-row">
+            <div class="compare-label"><i data-lucide="line-chart"></i>Gestão</div>
+            <p class="compare-text" data-antes="Planilhas desatualizadas e pouca clareza sobre o funil comercial." data-depois="Informações centralizadas, follow-ups programados e visão clara das oportunidades."></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. NOSSAS SOLUÇÕES (4 ÁREAS)
+       ========================================================================= -->
+  <section id="solucoes" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5 bg-brandSurface/40">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <div class="badge-tech mb-4">
+          <span class="badge-dot"></span>
+          <span>Nossas Soluções</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+          Quatro frentes de inovação para a <span class="text-gradient-lumionis">operação imobiliária</span>
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+          Cada solução parte de um problema real do seu processo comercial. Elas podem ser implementadas separadamente ou combinadas em uma operação integrada.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- 5.1 Inteligência Artificial -->
+        <article class="solution-card glass-panel glass-panel-hover rounded-2xl p-7 sm:p-8 reveal-on-scroll card-tech-glow border-t-2 border-t-emerald-500/40" style="--accent: 52, 211, 153">
+          <div class="flex items-start justify-between gap-4 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+              <i data-lucide="bot" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-[11px] text-zinc-500">01 / 04</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Inteligência Artificial</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed font-light mb-6">Agentes e assistentes que atendem, qualificam e apoiam a equipe comercial com o contexto da sua empresa.</p>
+          <ul class="solution-list">
+            <li>Agentes inteligentes para atendimento</li>
+            <li>Assistentes virtuais para imobiliárias e corretores</li>
+            <li>Qualificação automatizada de leads</li>
+            <li>Atendimento inteligente via WhatsApp</li>
+            <li>Automação de interações com potenciais compradores</li>
+            <li>Assistentes de suporte às operações comerciais</li>
+          </ul>
+          <div class="solution-foot">
+            <span><i data-lucide="target" class="w-3.5 h-3.5"></i>Resolve: demora na resposta e triagem manual</span>
+          </div>
+        </article>
+
+        <!-- 5.2 Automação e Integração -->
+        <article class="solution-card glass-panel glass-panel-hover rounded-2xl p-7 sm:p-8 reveal-on-scroll card-tech-glow border-t-2 border-t-brandPurple/40" style="--accent: 139, 92, 246">
+          <div class="flex items-start justify-between gap-4 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-brandPurple/10 border border-brandPurple/20 flex items-center justify-center text-brandPurple">
+              <i data-lucide="workflow" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-[11px] text-zinc-500">02 / 04</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Automação e Integração</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed font-light mb-6">Fluxos que conectam canais, sistemas e pessoas, eliminando tarefas repetitivas da rotina comercial.</p>
+          <ul class="solution-list">
+            <li>Automação de processos comerciais</li>
+            <li>Integração entre plataformas e sistemas</li>
+            <li>Distribuição automatizada de leads</li>
+            <li>Acompanhamento de oportunidades comerciais</li>
+            <li>Automações com n8n, APIs e webhooks</li>
+            <li>Redução de tarefas operacionais repetitivas</li>
+          </ul>
+          <div class="solution-foot">
+            <span><i data-lucide="target" class="w-3.5 h-3.5"></i>Resolve: retrabalho e sistemas desconectados</span>
+          </div>
+        </article>
+
+        <!-- 5.3 Presença Digital e Experiências -->
+        <article class="solution-card glass-panel glass-panel-hover rounded-2xl p-7 sm:p-8 reveal-on-scroll card-tech-glow border-t-2 border-t-brandCyan/40" style="--accent: 0, 245, 255">
+          <div class="flex items-start justify-between gap-4 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-brandCyan/10 border border-brandCyan/20 flex items-center justify-center text-brandCyan">
+              <i data-lucide="monitor-smartphone" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-[11px] text-zinc-500">03 / 04</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Presença Digital e Experiências</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed font-light mb-6">Sites e páginas pensados para gerar contatos qualificados, não apenas para exibir imóveis.</p>
+          <ul class="solution-list">
+            <li>Sites institucionais para imobiliárias</li>
+            <li>Landing pages para empreendimentos</li>
+            <li>Apresentação digital de imóveis</li>
+            <li>Experiências digitais para captação de clientes</li>
+            <li>Estruturas de conversão integradas aos canais comerciais</li>
+          </ul>
+          <div class="solution-foot">
+            <span><i data-lucide="target" class="w-3.5 h-3.5"></i>Resolve: visitantes que não viram contatos</span>
+          </div>
+        </article>
+
+        <!-- 5.4 Inteligência Comercial -->
+        <article class="solution-card glass-panel glass-panel-hover rounded-2xl p-7 sm:p-8 reveal-on-scroll card-tech-glow border-t-2 border-t-amber-500/40" style="--accent: 251, 191, 36">
+          <div class="flex items-start justify-between gap-4 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+              <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-[11px] text-zinc-500">04 / 04</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Inteligência Comercial</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed font-light mb-6">Organização e leitura das informações comerciais para decidir com clareza onde concentrar esforço.</p>
+          <ul class="solution-list">
+            <li>Organização de informações comerciais</li>
+            <li>Análise de oportunidades</li>
+            <li>Acompanhamento de potenciais clientes</li>
+            <li>Estruturação de processos de prospecção</li>
+            <li>Otimização do fluxo comercial</li>
+            <li>Soluções para melhorar a gestão de leads</li>
+          </ul>
+          <div class="solution-foot">
+            <span><i data-lucide="target" class="w-3.5 h-3.5"></i>Resolve: decisões sem dados e funil sem controle</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. APLICAÇÕES DE INTELIGÊNCIA ARTIFICIAL
+       ========================================================================= -->
+  <section id="ia" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal-on-scroll">
+        <div class="max-w-2xl">
+          <div class="badge-tech mb-4">
+            <span class="badge-dot"></span>
+            <span>Aplicações de IA</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Da mensagem do cliente à visita agendada: <span class="text-gradient-lumionis">um fluxo inteligente.</span>
+          </h2>
+        </div>
+        <p class="text-zinc-400 text-xs sm:text-sm max-w-md font-light">
+          Exemplo de jornada que pode ser construída com agentes de IA e automações. Cada etapa é configurada de acordo com as regras, os canais e as ferramentas da sua operação.
+        </p>
+      </div>
+
+      <!-- Pipeline interativo (novo componente) -->
+      <div class="pipeline reveal-on-scroll" id="pipeline">
+        <div class="pipeline-steps" role="tablist" aria-label="Etapas do fluxo">
+          <button type="button" class="pipeline-step active" role="tab" aria-selected="true" aria-controls="pipeline-panel" data-index="0">
+            <span class="pipeline-num">01</span>
+            <span class="pipeline-icon"><i data-lucide="inbox"></i></span>
+            <span class="pipeline-title">Captação</span>
+          </button>
+          <button type="button" class="pipeline-step" role="tab" aria-selected="false" aria-controls="pipeline-panel" data-index="1">
+            <span class="pipeline-num">02</span>
+            <span class="pipeline-icon"><i data-lucide="message-square-text"></i></span>
+            <span class="pipeline-title">Atendimento IA</span>
+          </button>
+          <button type="button" class="pipeline-step" role="tab" aria-selected="false" aria-controls="pipeline-panel" data-index="2">
+            <span class="pipeline-num">03</span>
+            <span class="pipeline-icon"><i data-lucide="scan-search"></i></span>
+            <span class="pipeline-title">Qualificação</span>
+          </button>
+          <button type="button" class="pipeline-step" role="tab" aria-selected="false" aria-controls="pipeline-panel" data-index="3">
+            <span class="pipeline-num">04</span>
+            <span class="pipeline-icon"><i data-lucide="git-fork"></i></span>
+            <span class="pipeline-title">Distribuição</span>
+          </button>
+          <button type="button" class="pipeline-step" role="tab" aria-selected="false" aria-controls="pipeline-panel" data-index="4">
+            <span class="pipeline-num">05</span>
+            <span class="pipeline-icon"><i data-lucide="calendar-check"></i></span>
+            <span class="pipeline-title">Acompanhamento</span>
+          </button>
+          <div class="pipeline-progress" aria-hidden="true"><span></span></div>
+        </div>
+
+        <div class="pipeline-panel glass-panel rounded-2xl border border-white/10" id="pipeline-panel" role="tabpanel" aria-live="polite">
+          <template data-step="0">
+            <div class="pipeline-detail">
+              <div>
+                <div class="pipeline-kicker">Etapa 01 • Entrada de leads</div>
+                <h3>Todos os contatos chegam a um único fluxo</h3>
+                <p>Mensagens do site, de landing pages, de anúncios, de redes sociais e do WhatsApp são reunidas em um ponto central, conforme as integrações disponíveis em cada canal.</p>
+              </div>
+              <ul class="pipeline-tags"><li>Site e landing pages</li><li>Anúncios</li><li>Portais</li><li>Redes sociais</li><li>WhatsApp</li></ul>
+            </div>
+          </template>
+          <template data-step="1">
+            <div class="pipeline-detail">
+              <div>
+                <div class="pipeline-kicker">Etapa 02 • Agente de atendimento</div>
+                <h3>Resposta imediata, com o tom da sua empresa</h3>
+                <p>Um agente de IA responde dúvidas frequentes sobre imóveis, empreendimentos, condições e documentação, usando a base de informações definida pela sua equipe — e sabe a hora de chamar um humano.</p>
+              </div>
+              <ul class="pipeline-tags"><li>WhatsApp</li><li>24 horas</li><li>Base de conhecimento</li><li>Transferência para humano</li></ul>
+            </div>
+          </template>
+          <template data-step="2">
+            <div class="pipeline-detail">
+              <div>
+                <div class="pipeline-kicker">Etapa 03 • Qualificação automatizada</div>
+                <h3>Perfil do cliente organizado antes do corretor entrar</h3>
+                <p>Durante a conversa, o agente identifica objetivo (morar ou investir), tipo de imóvel, região, faixa de investimento e prazo, e registra tudo de forma estruturada.</p>
+              </div>
+              <ul class="pipeline-tags"><li>Objetivo</li><li>Tipo de imóvel</li><li>Região</li><li>Faixa de investimento</li><li>Prazo</li></ul>
+            </div>
+          </template>
+          <template data-step="3">
+            <div class="pipeline-detail">
+              <div>
+                <div class="pipeline-kicker">Etapa 04 • Distribuição com n8n</div>
+                <h3>O lead certo para o corretor certo</h3>
+                <p>Workflows de automação encaminham cada oportunidade segundo regras da operação — região, especialidade, empreendimento ou rodízio — com o histórico da conversa anexado.</p>
+              </div>
+              <ul class="pipeline-tags"><li>n8n</li><li>Regras de rodízio</li><li>Notificação ao corretor</li><li>APIs e webhooks</li></ul>
+            </div>
+          </template>
+          <template data-step="4">
+            <div class="pipeline-detail">
+              <div>
+                <div class="pipeline-kicker">Etapa 05 • Acompanhamento comercial</div>
+                <h3>Nenhuma oportunidade esquecida</h3>
+                <p>Lembretes de follow-up, atualização do status no CRM ou planilha, apoio no agendamento de visitas e registros que alimentam a análise do funil comercial.</p>
+              </div>
+              <ul class="pipeline-tags"><li>Follow-up</li><li>Agendamento de visitas</li><li>CRM</li><li>Relatórios</li></ul>
+            </div>
+          </template>
+          <div id="pipeline-output"></div>
+        </div>
+      </div>
+
+      <!-- Agentes inteligentes -->
+      <div class="mt-16">
+        <div class="font-mono text-[11px] uppercase tracking-widest text-zinc-500 mb-6 reveal-on-scroll">Agentes inteligentes • exemplos de aplicação</div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="agents">
+
+          <article class="glass-panel glass-panel-hover agent-card rounded-2xl p-6 reveal-on-scroll border border-white/10">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400"><i data-lucide="headset" class="w-5 h-5"></i></div>
+              <div>
+                <h3 class="text-white font-semibold text-base leading-tight">Agente de Atendimento</h3>
+                <span class="font-mono text-[10px] text-zinc-500">Primeiro contato</span>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light mb-5">Recebe o cliente, responde às perguntas mais comuns e mantém a conversa ativa enquanto a equipe está ocupada ou fora do expediente.</p>
+            <ul class="agent-skills"><li>Dúvidas sobre imóveis</li><li>Condições e documentação</li><li>Encaminhamento ao corretor</li></ul>
+          </article>
+
+          <article class="glass-panel glass-panel-hover agent-card rounded-2xl p-6 reveal-on-scroll border border-white/10">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-brandCyan/10 border border-brandCyan/20 flex items-center justify-center text-brandCyan"><i data-lucide="user-search" class="w-5 h-5"></i></div>
+              <div>
+                <h3 class="text-white font-semibold text-base leading-tight">Agente de Qualificação</h3>
+                <span class="font-mono text-[10px] text-zinc-500">Triagem de leads</span>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light mb-5">Conduz perguntas de forma natural para entender perfil e momento de compra, priorizando quem está pronto para avançar.</p>
+            <ul class="agent-skills"><li>Perfil e objetivo</li><li>Faixa de investimento</li><li>Priorização de contatos</li></ul>
+          </article>
+
+          <article class="glass-panel glass-panel-hover agent-card rounded-2xl p-6 reveal-on-scroll border border-white/10">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-brandPurple/10 border border-brandPurple/20 flex items-center justify-center text-brandPurple"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
+              <div>
+                <h3 class="text-white font-semibold text-base leading-tight">Assistente do Corretor</h3>
+                <span class="font-mono text-[10px] text-zinc-500">Apoio comercial</span>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light mb-5">Resume conversas, organiza próximos passos e ajuda o corretor a chegar a cada atendimento com o contexto completo do cliente.</p>
+            <ul class="agent-skills"><li>Resumo de conversas</li><li>Lembretes de follow-up</li><li>Organização da agenda</li></ul>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. DIFERENCIAIS + MÉTODO
+       ========================================================================= -->
+  <section id="diferenciais" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5 bg-brandSurface/40">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="max-w-3xl mx-auto text-center mb-16 reveal-on-scroll">
+        <div class="badge-tech mb-4">
+          <span class="badge-dot"></span>
+          <span>Por Que a LUMIONIS</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+          Uma parceira de inovação, <span class="text-gradient-lumionis">não uma agência tradicional</span>
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+          Não vendemos ferramentas isoladas. Entendemos a sua operação, desenhamos a solução e implementamos a tecnologia que faz sentido para o seu negócio.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brandCyan mb-4"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Tecnologia aplicada a problemas reais</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">Cada implementação começa por um gargalo concreto do processo comercial — nunca por modismo tecnológico.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brandPurple mb-4"><i data-lucide="sliders-horizontal" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Soluções personalizadas</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">Imobiliária, corretor autônomo e incorporadora têm rotinas diferentes. A solução é desenhada para a sua realidade.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brandBlue mb-4"><i data-lucide="merge" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Integração de sistemas</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">Partimos das ferramentas que você já usa e as conectamos sempre que possível, evitando trocas desnecessárias.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-emerald-400 mb-4"><i data-lucide="brain-circuit" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Inteligência artificial e automação</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">Agentes de IA e workflows com n8n trabalhando juntos: a IA conversa, a automação executa.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-amber-400 mb-4"><i data-lucide="compass" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Visão estratégica de negócios</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">A tecnologia é meio, não fim. Cada decisão técnica considera o impacto no atendimento, nas vendas e na operação.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 transition-colors reveal-on-scroll">
+          <div class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-rose-400 mb-4"><i data-lucide="handshake" class="w-5 h-5"></i></div>
+          <h3 class="text-white font-semibold text-base mb-2">Contato direto com quem desenvolve</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed font-light">Consultoria, desenvolvimento e implementação conduzidos diretamente por quem desenvolve a solução, sem intermediários.</p>
+        </div>
+      </div>
+
+      <!-- Método -->
+      <div class="reveal-on-scroll">
+        <div class="text-center mb-10">
+          <div class="font-mono text-[11px] uppercase tracking-widest text-brandCyan mb-2">Como trabalhamos</div>
+          <h3 class="text-2xl font-bold text-white">Do diagnóstico à evolução contínua</h3>
+        </div>
+        <ol class="method-track">
+          <li class="method-step" style="--c: 0, 245, 255">
+            <span class="method-num">01</span>
+            <h4>Diagnóstico</h4>
+            <p>Mapeamos canais de entrada, rotina dos corretores, ferramentas atuais e pontos de perda de oportunidades.</p>
+          </li>
+          <li class="method-step" style="--c: 139, 92, 246">
+            <span class="method-num">02</span>
+            <h4>Arquitetura</h4>
+            <p>Desenhamos a solução: agentes, automações, integrações e páginas — com escopo e prioridades claros.</p>
+          </li>
+          <li class="method-step" style="--c: 59, 130, 246">
+            <span class="method-num">03</span>
+            <h4>Implementação</h4>
+            <p>Construímos, testamos e colocamos em operação sem interromper a rotina comercial da equipe.</p>
+          </li>
+          <li class="method-step" style="--c: 52, 211, 153">
+            <span class="method-num">04</span>
+            <h4>Evolução</h4>
+            <p>Acompanhamos o uso, ajustamos regras e respostas e evoluímos a solução conforme a operação cresce.</p>
+          </li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. PERGUNTAS FREQUENTES
+       ========================================================================= -->
+  <section id="faq" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12 reveal-on-scroll">
+        <div class="badge-tech mb-4">
+          <span class="badge-dot"></span>
+          <span>Dúvidas Frequentes</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Antes da <span class="text-gradient-lumionis">primeira conversa</span>
+        </h2>
+      </div>
+
+      <div class="space-y-3 reveal-on-scroll">
+        <details class="faq-item">
+          <summary>A inteligência artificial substitui o corretor?<i data-lucide="plus"></i></summary>
+          <p>Não. O objetivo é tirar do corretor as tarefas repetitivas — responder perguntas básicas, coletar informações, organizar contatos — para que ele dedique mais tempo ao relacionamento e à negociação. O agente pode ser configurado para transferir a conversa para uma pessoa sempre que necessário.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Preciso trocar o CRM ou os sistemas que já uso?<i data-lucide="plus"></i></summary>
+          <p>Não necessariamente. No diagnóstico avaliamos as ferramentas atuais e, sempre que elas oferecem meios de integração (como APIs ou webhooks), conectamos a solução a elas. Quando não houver essa possibilidade, apresentamos as alternativas de forma transparente.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Atendem corretores autônomos ou apenas empresas maiores?<i data-lucide="plus"></i></summary>
+          <p>Atendemos ambos. O escopo é dimensionado para a realidade de cada operação — de um corretor que quer organizar seus leads e automatizar o primeiro atendimento até imobiliárias, incorporadoras e construtoras com equipes comerciais.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Quanto tempo leva para implementar?<i data-lucide="plus"></i></summary>
+          <p>Depende do escopo, das integrações envolvidas e da quantidade de canais. O prazo é definido com clareza após o diagnóstico, e a implementação pode ser feita em etapas para que a operação comece a se beneficiar o quanto antes.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. CONTATO E CONVERSÃO
+       ========================================================================= -->
+  <section id="contato" class="py-24 px-4 sm:px-6 lg:px-12 relative z-10 border-t border-white/5 bg-gradient-to-b from-transparent to-brandSurface/60">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Coluna esquerda -->
+        <div class="lg:col-span-5 reveal-on-scroll">
+          <div class="badge-tech mb-4">
+            <span class="badge-dot"></span>
+            <span>Próximo Passo</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-6">
+            Vamos desenhar a tecnologia da sua <span class="text-gradient-lumionis">operação imobiliária?</span>
+          </h2>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-8 font-light">
+            Conte o seu cenário em uma conversa sem compromisso. Avaliamos canais, processos e ferramentas atuais e indicamos por onde começar.
+          </p>
+
+          <!-- Responsável -->
+          <div class="glass-panel rounded-2xl p-5 border border-white/10 flex items-center gap-4 mb-6">
+            <img src="assets/images/gabriel.png" alt="Gabriel dos Reis Andrade — fundador da LUMIONIS" class="w-16 h-16 rounded-xl object-cover border border-brandCyan/40 shrink-0" loading="lazy" width="64" height="64">
+            <div class="min-w-0">
+              <div class="text-white font-semibold text-sm">Gabriel dos Reis Andrade</div>
+              <div class="text-[11px] font-mono text-brandCyan mb-1">CEO &amp; Fundador • LUMIONIS</div>
+              <p class="text-xs text-zinc-400 leading-relaxed">Atendimento comercial e técnico direto com quem desenvolve a solução.</p>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-white/[0.02] border border-white/5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 flex-shrink-0"><i data-lucide="phone" class="w-5 h-5"></i></div>
+              <div>
+                <span class="text-[11px] font-mono text-zinc-400 block">WhatsApp Oficial (Brasil)</span>
+                <a href="https://wa.me/5521998563527?text=Ol%C3%A1,%20Gabriel!%20Conheci%20a%20LUMIONIS%20Real%20Estate%20e%20gostaria%20de%20conversar%20sobre%20solu%C3%A7%C3%B5es%20para%20o%20mercado%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:text-emerald-400 transition-colors">+55 21 99856-3527 (Gabriel)</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-white/[0.02] border border-white/5">
+              <div class="w-10 h-10 rounded-lg bg-brandCyan/10 border border-brandCyan/20 flex items-center justify-center text-brandCyan flex-shrink-0"><i data-lucide="mail" class="w-5 h-5"></i></div>
+              <div>
+                <span class="text-[11px] font-mono text-zinc-400 block">E-mail Institucional</span>
+                <a href="mailto:lumionisbr@gmail.com?subject=LUMIONIS%20Real%20Estate" class="text-sm font-semibold text-white hover:text-brandCyan transition-colors">lumionisbr@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="lg:col-span-7 reveal-on-scroll">
+          <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10">
+            <h3 class="text-lg font-bold text-white mb-1 flex items-center gap-2">
+              <i data-lucide="send" class="w-4 h-4 text-brandCyan"></i>
+              <span>Solicite um diagnóstico da sua operação</span>
+            </h3>
+            <p class="text-xs text-zinc-500 mb-6">Ao enviar, a mensagem é organizada e aberta no WhatsApp para você confirmar o envio.</p>
+
+            <form id="contact-form" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="nome" class="block text-xs font-medium text-zinc-300 mb-1.5">Nome completo *</label>
+                  <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome" class="form-input">
+                </div>
+                <div>
+                  <label for="empresa" class="block text-xs font-medium text-zinc-300 mb-1.5">Empresa / CRECI</label>
+                  <input type="text" id="empresa" name="empresa" autocomplete="organization" placeholder="Imobiliária, incorporadora ou CRECI" class="form-input">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="email" class="block text-xs font-medium text-zinc-300 mb-1.5">E-mail *</label>
+                  <input type="email" id="email" name="email" required autocomplete="email" placeholder="seu@empresa.com" class="form-input">
+                </div>
+                <div>
+                  <label for="whatsapp" class="block text-xs font-medium text-zinc-300 mb-1.5">WhatsApp com DDD</label>
+                  <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" placeholder="(21) 99999-9999" class="form-input">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="perfil" class="block text-xs font-medium text-zinc-300 mb-1.5">Perfil</label>
+                  <select id="perfil" name="perfil" class="form-input text-zinc-300 bg-brandDark">
+                    <option value="Imobiliária">Imobiliária</option>
+                    <option value="Corretor(a) de imóveis">Corretor(a) de imóveis</option>
+                    <option value="Incorporadora">Incorporadora</option>
+                    <option value="Construtora">Construtora</option>
+                    <option value="Administradora de imóveis">Administradora de imóveis</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="servico" class="block text-xs font-medium text-zinc-300 mb-1.5">Área de maior interesse</label>
+                  <select id="servico" name="servico" class="form-input text-zinc-300 bg-brandDark">
+                    <option value="Inteligência Artificial">Inteligência Artificial</option>
+                    <option value="Automação e Integração">Automação e Integração</option>
+                    <option value="Presença Digital e Experiências">Presença Digital e Experiências</option>
+                    <option value="Inteligência Comercial">Inteligência Comercial</option>
+                    <option value="Diagnóstico completo">Ainda não sei — quero um diagnóstico</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="mensagem" class="block text-xs font-medium text-zinc-300 mb-1.5">Qual é o principal desafio hoje? *</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Ex.: recebemos muitos contatos pelo WhatsApp e não conseguimos responder a todos rapidamente..." class="form-input"></textarea>
+              </div>
+
+              <div id="form-error" class="hidden text-xs text-rose-400" role="alert"></div>
+              <div id="form-feedback" class="hidden" aria-live="polite"></div>
+
+              <button type="submit" class="btn-lumionis-primary w-full text-sm py-3 flex items-center justify-center gap-2 mt-4">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Enviar pelo WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER
+       ========================================================================= -->
+  <footer class="py-16 px-4 sm:px-6 lg:px-12 border-t border-white/10 bg-brandDark relative z-10 text-xs">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-white/5">
+
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/logo.jpg" alt="LUMIONIS" class="w-8 h-8 rounded-lg border border-white/10">
+            <span class="text-white font-bold tracking-tight text-base">LUMIONIS</span>
+          </div>
+          <p class="text-zinc-400 leading-relaxed font-light max-w-sm">
+            Iluminando ideias e transformando negócios. Inteligência artificial, automação, integração de sistemas e soluções digitais para o mercado imobiliário.
+          </p>
+          <div class="text-zinc-500 font-mono text-[11px]">
+            E-mail oficial: <a href="mailto:lumionisbr@gmail.com" class="text-zinc-400 hover:text-white transition-colors">lumionisbr@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 space-y-2">
+          <div class="font-semibold text-white font-mono uppercase text-[11px] tracking-wider mb-3">Navegação</div>
+          <div><a href="#mercado" class="text-zinc-400 hover:text-white transition-colors">O Mercado Imobiliário</a></div>
+          <div><a href="#solucoes" class="text-zinc-400 hover:text-white transition-colors">Nossas Soluções</a></div>
+          <div><a href="#ia" class="text-zinc-400 hover:text-white transition-colors">Aplicações de IA</a></div>
+          <div><a href="#diferenciais" class="text-zinc-400 hover:text-white transition-colors">Diferenciais</a></div>
+          <div><a href="#faq" class="text-zinc-400 hover:text-white transition-colors">Dúvidas Frequentes</a></div>
+          <div><a href="#contato" class="text-zinc-400 hover:text-white transition-colors">Fale Conosco</a></div>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <div class="font-semibold text-white font-mono uppercase text-[11px] tracking-wider mb-3">Contato Comercial</div>
+          <div class="text-zinc-400">
+            <strong class="text-zinc-200">Brasil:</strong> Gabriel (CEO)<br>
+            <a href="https://wa.me/5521998563527" target="_blank" rel="noopener noreferrer" class="text-brandCyan hover:underline font-mono">+55 21 99856-3527</a>
+          </div>
+          <div class="text-zinc-400 pt-2">
+            <strong class="text-zinc-200">LUMIONIS:</strong><br>
+            <a href="../pt-br/" class="text-brandPurple hover:underline font-mono">Conhecer o site institucional →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-zinc-500 font-mono text-[11px] text-center sm:text-left">
+        <div>© 2026 LUMIONIS • AI &amp; DIGITAL INNOVATION. Todos os direitos reservados.</div>
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Vertical Real Estate</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: núcleo reaproveitado + componentes da vertical -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/realestate.js"></script>
+</body>
+</html>
